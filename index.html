@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food delivery website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <!-- HEADER PART  -->
+    <header>
+        <nav class="nav-bar flex between wrapper">
+            <a class="logo" href="#">Foodie</a>
+
+            <!-- DESKTOP MENUE  -->
+
+            <ul class="nav-list  flex between  gap-3">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contacts</a></li>
+            </ul>
+            <div class="desktop-action flex gap-2">
+                <a class="cart-icon" href="#">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <a class="btn" href="#">Sign In &nbsp;
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <a class="humburger" href="#">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <!-- MOBILE MENUE  -->
+
+            <ul class="mobile-menue">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contacts</a></li>
+                <li>
+                    <a class="btn" href="#">Sign In &nbsp;
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SEACTION PART  -->
+
+    <main>
+        <section>
+            <div class="hero-section flex wrapper gap-4">
+                <div class="content">
+                    <h1>Enjoy Your Delicious
+                        <span>Food</span>
+                    </h1>
+
+                    <p class="pera">
+                        We will fill your tummy with delicious <br>
+                        food with fast delivery
+                    </p>
+                    <div class="flex gap-2">
+                        <a href="#" class="btn">Order now</a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="image-container">
+                    <img src="Images/delivery-boy.png" alt="">
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our Services</h5>
+                    <h2>How does it work?</h2>
+                </div>
+
+                <div class="flex text-center mt-4 gap-4">
+                    <div class="Service-card">
+                        <div class="image-container">
+                            <img src="Images/easy-to-order.png" alt="">
+                        </div>
+                        <h3>Easy to Order</h3>
+                        <p>you only need a few steps in ordering food.</p>
+                    </div>
+
+                    <div class="Service-card">
+                        <div class="image-container">
+                            <img src="Images/best-quality.png" alt="">
+                        </div>
+                        <h3>Best Quality</h3>
+                        <p>Not only fast for us in quality is also number one.</p>
+                    </div>
+                    <div class="Service-card">
+                        <div class="image-container">
+                            <img src="Images/fast-delivery.png" alt="">
+                        </div>
+                        <h3>Fast delivery</h3>
+                        <p>Delivery that is always ontime even faster</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our Menu</h5>
+                    <h2>The Most Popular</h2>
+                    <div class="card-list text-center flex mt-4 gap-2">
+                        <!-- <div class="order-card">
+                    <div class="card-image">
+                        <img src="Images/burger.png" alt="">
+                    </div>
+
+                    <h4>Double Beef Burger</h4>
+                    <h4 class="price">$200</h4>
+                    <a class="btn" href="#">Add to Cart</a>
+
+                    </div>  -->
+                    </div>
+                </div>
+
+                    <!-- CART TAB -->
+
+                    <div class="cart-tab">
+                        <h3>Your Cart</h3>
+
+                        <div class="cart-list">
+                            <!-- <div class="item">
+                                <div class="item-image">
+                                    <img src="Images/burger.png">
+                                </div>
+                                <div>
+                                    <h4>Double Beef Burger</h4>
+                                    <h4 class="item-total">$200</h4>
+                                </div>
+                                <div class="flex">
+                                    <a href="#" class="quantity-btn">
+                                        <i class="fa-solid fa-minus"></i>
+                                    </a>
+                                    <h4 class="quality-value">1</h4>
+                                    <a href="#" class="quantity-btn">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </a>
+                                </div>
+                            </div> -->
+                        
+                        </div>
+
+                        <div class="total-container">
+                            <h4 >Total:</h4>
+                            <h4 class="cart-total">$0.00</h4>
+                        </div>
+                        <div class="btn-container flex gap-2">
+                            <a href="#" class="btn close-btn">Close</a>
+                            <a href="#" class="btn">Check out</a>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top flex gap-3">
+                <div class="image-container">
+                    <img src="Images/delivery-boy-with-phone.png" alt="">
+                </div>
+
+                <div class="review-container">
+                    <h5>Our reviews</h5>
+                    <h2>What they say?</h2>
+
+
+                    <div class="review-container">
+
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper mt-4">
+
+                                <div class="swiper-slide">
+                                    <div class="flex gap-2">
+                                        <div class="profile">
+                                            <img src="Images/profile1.jpeg" alt="">
+                                        </div>
+                                        <div>
+                                            <h4>Guy Hawkins</h4>
+                                            <div class="mt-half">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <p class="pera">
+                                        Foodie is the best. Besides the many delicious meals,
+                                        the service is also very good, especially very fast
+                                        delivery. I highly recommend Foodie to you
+                                    </p>
+                                </div>
+
+
+                                <div class="swiper-slide">
+                                    <div class="flex gap-2">
+                                        <div class="profile">
+                                            <img src="Images/profile2.jpeg" alt="">
+                                        </div>
+                                        <div>
+                                            <h4>Sophia Anderson</h4>
+                                            <div class="mt-half">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <p class="pera">
+                                        Fresh ingrediants, creative menu, and warm service
+                                        make this spot a hidden gem. Perfect for casual dinners
+                                        or special nights out. Truly a foodie's paradise!
+                                    </p>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="flex gap-2">
+                                        <div class="profile">
+                                            <img src="Images/profile3.jpeg" alt="">
+                                        </div>
+                                        <div>
+                                            <h4>Olivia Smith</h4>
+                                            <div class="mt-half">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <p class="pera">
+                                        Delicious dishes,cozy ambiance, and expectional service.
+                                        A must-visit for food lovers seeking bold flavours and
+                                        unforgettable dining experiences. Highly recammended,
+                                        every bite delights
+                                    </p>
+                                </div>
+
+                            </div>
+                            <div class="flex between">
+                                <a href="#" class="arrow" id="next">
+                                    <i class="fa-solid fa-arrow-left"></i>
+                                </a>
+                                <a href="#" class="arrow" id="prev">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="app-container flex between">
+                    <div class="image-container">
+                        <img src="Images/mobile-app.png" alt="">
+                    </div>
+                    <div class="content">
+                        <h5>Our Application</h5>
+                        <h2>Simple Way To <br> Order Your Food</h2>
+                        <p class="pera">
+                            Discover food wherever and wherever <br>
+                            and get your food delivery quickly.
+                        </p>
+                        <a href="#" class="btn">Get the App</a>
+                    </div>
+                </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our subscriber</h5>
+                    <h2>Subscribe To Our Newsletter</h2>
+                    <p class="pera m-auto">
+                        We recammended you to subscribe our newspaper, drop your email below to get daily update about
+                        us.
+                    </p>
+
+                    <label class="input-container flex">
+                        <input type="email" name="email" id="email" placeholder="Enter your email address"
+                            autocomplete="off">
+                        <a href="#" class="btn">Subscribe</a>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER PART -->
+
+    <footer>
+        <div class="footer-container">
+            <div class="flex wrapper gap-4">
+                <div class="footer-wrapper">
+                    <a href="#" class="logo">Foodie.</a>
+
+                    <p class="mt-one-half">
+                        We will fill your tummy with delicious <br>
+                        food with fast delivery
+                    </p>
+
+                    <div class="flex gap-2 mt-one-half">
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+                    </div>
+                </div>
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Our Menu</h4>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Special</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Popular</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Category</a>
+                    </li>
+                </ul>
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Company</h4>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Why foodie</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Partner with us</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">About us</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">FAQ's</a>
+                    </li>
+                </ul>
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Support</h4>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Account</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Support Center</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Feedback</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a class="footer-link" href="#">Contacts</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>

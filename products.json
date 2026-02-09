@@ -1,0 +1,50 @@
+[
+    {
+        "id" : 1,
+        "name" : "Double Beef Burger",
+        "price" : "$9.67",
+        "images" : "Images/burger.png"
+    },
+    {
+        "id" : 2,
+        "name" : "Veggie Pizza",
+        "price" : "$10.99",
+        "images" : "Images/pizza.png"
+    },
+    {
+        "id" : 3,
+        "name" : "Fried Chicken",
+        "price" : "$13.45",
+        "images" : "Images/fried-chicken.png"
+    },
+    {
+        "id" : 4,
+        "name" : "Chicken Roll",
+        "price" : "$7.50",
+        "images" : "Images/chicken-roll.png"
+    },
+    {
+        "id" : 5,
+        "name" : "Sub Sandwitch",
+        "price" : "$6.99",
+        "images" : "Images/sandwich.png"
+    },
+    {
+        "id" : 6,
+        "name" : " Chicken Lasagna",
+        "price" : "$16.45",
+        "images" : "Images/lasagna.png"
+    },
+    {
+        "id" : 7,
+        "name" : "Itallian Spaghetti",
+        "price" : "$7.65",
+        "images" : "Images/spaghetti.png"
+    },
+    {
+        "id" : 8,
+        "name" : "Spring Roll",
+        "price" : "$9.31",
+        "images" : "Images/spring-roll.png"
+    }
+]
